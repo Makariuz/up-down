@@ -1,4 +1,4 @@
-# blackops
+# devops (ignore commit history)
 
 Small Terraform project for creating a Hetzner Cloud server with SSH access and a basic first-boot setup script.
 
