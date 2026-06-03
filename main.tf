@@ -6,7 +6,7 @@ module "server" {
     image       = "ubuntu-24.04"
     server_type = "cx23"
     owner       = "<user>"
-    user_data   = file("start-script.sh")
+    user_data   = file("scripts/start-script.sh")
   }
 
 
