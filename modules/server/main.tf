@@ -10,6 +10,7 @@ resource "hcloud_server" "web" {
   image       = var.hcloud_server.image
   server_type = var.hcloud_server.server_type
   ssh_keys    = [hcloud_ssh_key.main.id]
+  firewall_ids = var.hcloud_server.firewall_ids
 
   labels = {
     "owner" = var.hcloud_server.owner

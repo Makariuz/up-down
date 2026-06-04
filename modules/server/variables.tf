@@ -15,6 +15,7 @@ variable "hcloud_server" {
     name        = string
     image       = string
     server_type = string
+    firewall_ids = list(string)
     owner       = string
     user_data   = string
   })
